@@ -1,0 +1,17 @@
+# Dataset — demasiado grande para GitHub (1.7 GB)
+data/
+Male Faces/
+Female Faces/
+
+# Checkpoints y logs de entrenamiento
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.env/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
