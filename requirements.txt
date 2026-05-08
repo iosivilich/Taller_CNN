@@ -1,5 +1,5 @@
 streamlit>=1.30
-tensorflow>=2.16
+tensorflow-cpu==2.18.0
 numpy>=1.24,<2.0
 opencv-python-headless
 matplotlib
